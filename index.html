@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Eddi · Valentine's Day 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+            padding: 2rem 1rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Animated gradient background */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 50%, rgba(255, 107, 107, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 195, 113, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(240, 147, 251, 0.3) 0%, transparent 50%);
+            animation: gradientShift 15s ease infinite;
+        }
+
+        @keyframes gradientShift {
+
+            0%,
+            100% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            animation: floatHeart 8s infinite ease-in-out;
+            opacity: 0.15;
+            pointer-events: none;
+            filter: blur(1px);
+        }
+
+        @keyframes floatHeart {
+
+            0%,
+            100% {
+                transform: translateY(0) translateX(0) rotate(0deg) scale(1);
+            }
+
+            25% {
+                transform: translateY(-30px) translateX(20px) rotate(10deg) scale(1.1);
+            }
+
+            50% {
+                transform: translateY(-50px) translateX(-10px) rotate(-5deg) scale(0.9);
+            }
+
+            75% {
+                transform: translateY(-30px) translateX(-20px) rotate(8deg) scale(1.05);
+            }
+        }
+
+        .card {
+            max-width: 750px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 40px;
+            box-shadow:
+                0 30px 60px rgba(0, 0, 0, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            padding: 3rem 2.5rem;
+            position: relative;
+            z-index: 10;
+            animation: cardEntrance 0.8s ease-out;
+        }
+
+        @keyframes cardEntrance {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Decorative corner accents */
+        .card::before,
+        .card::after {
+            content: '❤️';
+            position: absolute;
+            font-size: 1.5rem;
+            opacity: 0.3;
+            animation: pulse 2s infinite;
+        }
+
+        .card::before {
+            top: 20px;
+            left: 20px;
+        }
+
+        .card::after {
+            bottom: 20px;
+            right: 20px;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.3;
+            }
+
+            50% {
+                transform: scale(1.2);
+                opacity: 0.5;
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .header-icon {
+            font-size: 4rem;
+            margin-bottom: 0.5rem;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+            filter: drop-shadow(0 4px 10px rgba(255, 0, 100, 0.3));
+        }
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            10%,
+            30% {
+                transform: scale(1.15);
+            }
+
+            20%,
+            40% {
+                transform: scale(1.1);
+            }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            color: #c2185b;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            background: linear-gradient(135deg, #c2185b, #e91e63, #f06292);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: #7b1fa2;
+            opacity: 0.9;
+        }
+
+        /* Photo Gallery Section */
+        .photo-gallery {
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .gallery-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #c2185b;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .photo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .photo-frame {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: 25px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            box-shadow:
+                0 15px 35px rgba(225, 51, 113, 0.3),
+                0 0 0 8px rgba(255, 255, 255, 0.3),
+                0 0 0 9px rgba(225, 51, 113, 0.2);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            cursor: pointer;
+        }
+
+        .photo-frame:hover {
+            transform: translateY(-10px) scale(1.05) rotate(2deg);
+            box-shadow:
+                0 25px 50px rgba(225, 51, 113, 0.4),
+                0 0 0 8px rgba(255, 255, 255, 0.4),
+                0 0 0 9px rgba(225, 51, 113, 0.3);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .photo-placeholder-text {
+            font-size: 1rem;
+            margin-top: 0.5rem;
+            font-family: 'Poppins', sans-serif;
+            opacity: 0.9;
+        }
+
+        .upload-section {
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+
+        .upload-btn-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .upload-btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 10px 25px rgba(118, 75, 162, 0.3);
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .upload-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(118, 75, 162, 0.4);
+        }
+
+        .upload-btn-wrapper input[type=file] {
+            position: absolute;
+            left: 0;
+            top: 0;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .message-container {
+            background: linear-gradient(135deg, #fff5f8 0%, #ffe8f0 100%);
+            padding: 2.5rem 2rem;
+            border-radius: 30px;
+            margin: 2rem 0;
+            border: 2px solid rgba(225, 51, 113, 0.2);
+            box-shadow:
+                0 10px 30px rgba(225, 51, 113, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .message-container:hover {
+            transform: translateY(-5px);
+            box-shadow:
+                0 15px 40px rgba(225, 51, 113, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+
+        .message-container::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 4rem;
+            color: #f48fb1;
+            font-family: 'Playfair Display', serif;
+            opacity: 0.3;
+        }
+
+        .love-message {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #4a148c;
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+            font-weight: 600;
+            position: relative;
+        }
+
+        .quote-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #6a1b9a;
+            text-align: center;
+            margin-top: 1.5rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .romantic-btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .romantic-btn.primary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .romantic-btn.primary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(245, 87, 108, 0.4);
+        }
+
+        .romantic-btn.secondary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .romantic-btn.secondary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(118, 75, 162, 0.4);
+        }
+
+        .romantic-btn:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        .love-meter {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .love-meter-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #c2185b;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .love-meter-bar {
+            width: 100%;
+            height: 30px;
+            background: linear-gradient(to right, #fff 0%, #ffe8f0 100%);
+            border-radius: 50px;
+            overflow: hidden;
+            border: 2px solid rgba(225, 51, 113, 0.3);
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .love-meter-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #f093fb 0%, #f5576c 50%, #ff006e 100%);
+            border-radius: 50px;
+            transition: width 1s cubic-bezier(0.23, 1, 0.32, 1);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 1rem;
+            font-size: 1.2rem;
+            box-shadow: 0 0 20px rgba(255, 0, 110, 0.5);
+            animation: glow 2s infinite;
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(255, 0, 110, 0.5);
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(255, 0, 110, 0.8);
+            }
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .reason-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 245, 248, 0.9) 100%);
+            padding: 1.5rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid rgba(225, 51, 113, 0.2);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(225, 51, 113, 0.2);
+            border-color: rgba(225, 51, 113, 0.4);
+        }
+
+        .reason-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .reason-text {
+            font-family: 'Poppins', sans-serif;
+            color: #6a1b9a;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 2px solid rgba(225, 51, 113, 0.2);
+        }
+
+        .footer-signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #c2185b;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-date {
+            font-size: 0.9rem;
+            color: #7b1fa2;
+            opacity: 0.7;
+        }
+
+        /* Sparkle effect */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            animation: sparkleAnimation 1s ease-out forwards;
+            font-size: 1.5rem;
+            z-index: 1000;
+        }
+
+        @keyframes sparkleAnimation {
+            0% {
+                transform: translate(0, 0) scale(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translate(var(--tx), var(--ty)) scale(1.5) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Modal for full-size image */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 10000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            animation: fadeIn 0.3s;
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            border-radius: 15px;
+            box-shadow: 0 0 50px rgba(255, 255, 255, 0.3);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 30px;
+            right: 50px;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .modal-close:hover {
+            transform: scale(1.2) rotate(90deg);
+        }
+
+        /* Video Gallery Section */
+        .video-gallery {
+            margin: 2.5rem 0;
+            position: relative;
+        }
+
+        .video-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .video-frame {
+            position: relative;
+            border-radius: 25px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow:
+                0 15px 35px rgba(118, 75, 162, 0.3),
+                0 0 0 8px rgba(255, 255, 255, 0.3),
+                0 0 0 9px rgba(118, 75, 162, 0.2);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .video-frame:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow:
+                0 25px 50px rgba(118, 75, 162, 0.4),
+                0 0 0 8px rgba(255, 255, 255, 0.4),
+                0 0 0 9px rgba(118, 75, 162, 0.3);
+        }
+
+        .video-frame video {
+            width: 100%;
+            display: block;
+            border-radius: 25px;
+        }
+
+        .video-label {
+            text-align: center;
+            padding: 0.8rem;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+            color: #7b1fa2;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .card {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.4rem;
+            }
+
+            .love-message {
+                font-size: 1.2rem;
+            }
+
+            .romantic-btn,
+            .upload-btn {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+
+            .photo-container {
+                grid-template-columns: 1fr;
+            }
+
+            .video-container {
+                grid-template-columns: 1fr;
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-close {
+                top: 15px;
+                right: 15px;
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Floating hearts background -->
+    <div class="heart" style="top: 10%; left: 5%; animation-delay: 0s;">💕</div>
+    <div class="heart" style="top: 20%; right: 10%; animation-delay: 1s; font-size: 2.5rem;">💖</div>
+    <div class="heart" style="top: 60%; left: 8%; animation-delay: 2s; font-size: 1.8rem;">💗</div>
+    <div class="heart" style="bottom: 15%; right: 15%; animation-delay: 3s; font-size: 2.2rem;">💝</div>
+    <div class="heart" style="top: 40%; right: 5%; animation-delay: 1.5s; font-size: 2rem;">💓</div>
+    <div class="heart" style="bottom: 25%; left: 12%; animation-delay: 2.5s; font-size: 2.3rem;">💞</div>
+
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <main class="card">
+        <div class="header">
+            <div class="header-icon">💖</div>
+            <h1>My Dearest Eddi</h1>
+            <div class="subtitle">You Are My Everything</div>
+        </div>
+
+        <!-- Photo Gallery Section -->
+        <div class="photo-gallery">
+            <div class="gallery-title">✨ Our Beautiful Moments Together ✨</div>
+            <div class="photo-container" id="photoContainer">
+                <div class="photo-frame" onclick="openModal('media/image.png')">
+                    <img src="media/image.png" alt="Our beautiful moment together">
+                </div>
+                <div class="photo-frame" onclick="openModal('media/image copy.png')">
+                    <img src="media/image copy.png" alt="Another beautiful moment together">
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Gallery Section -->
+        <div class="video-gallery">
+            <div class="gallery-title">🎬 Our Precious Memories 🎬</div>
+            <div class="video-container">
+                <div class="video-frame">
+                    <video controls playsinline preload="metadata">
+                        <source src="media/WhatsApp Video 2026-02-14 at 11.09.52.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-label">💕 A moment to remember 💕</div>
+                </div>
+                <div class="video-frame">
+                    <video controls playsinline preload="metadata">
+                        <source src="media/WhatsApp Video 2026-02-14 at 11.15.55.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-label">💖 Forever in my heart 💖</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="message-container">
+            <div class="love-message" id="loveMessage">
+                Eddi, every moment with you is a beautiful dream come true. You are the reason my heart beats with joy
+                and my soul sings with happiness.
+            </div>
+            <div class="quote-text" id="quoteText">
+                "In your arms, I have found my home, my peace, and my forever."
+            </div>
+        </div>
+
+        <div class="love-meter">
+            <div class="love-meter-title">My Love For Eddi</div>
+            <div class="love-meter-bar">
+                <div class="love-meter-fill" id="loveMeterFill" style="width: 90%;">
+                    <span>❤️ 90%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="reasons-grid">
+            <div class="reason-card">
+                <span class="reason-icon">🌹</span>
+                <div class="reason-text">Eddi's Beautiful Smile</div>
+            </div>
+            <div class="reason-card">
+                <span class="reason-icon">✨</span>
+                <div class="reason-text">Eddi's Kind Heart</div>
+            </div>
+            <div class="reason-card">
+                <span class="reason-icon">🌟</span>
+                <div class="reason-text">Eddi's Amazing Spirit</div>
+            </div>
+            <div class="reason-card">
+                <span class="reason-icon">💫</span>
+                <div class="reason-text">The Way Eddi Loves Me</div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="romantic-btn primary" id="nextMessageBtn">
+                <span>💕</span>
+                <span>Another Message</span>
+            </button>
+            <button class="romantic-btn secondary" id="increaseLoveBtn">
+                <span>💗</span>
+                <span>Increase Love</span>
+            </button>
+        </div>
+
+        <div class="footer">
+            <div class="footer-signature">Forever Yours, My Eddi ❤️</div>
+            <div class="footer-date">Valentine's Day 2026</div>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            // Romantic messages for Eddi
+            const loveMessages = [
+                {
+                    message: "Eddi, every moment with you is a beautiful dream come true. You are the reason my heart beats with joy and my soul sings with happiness.",
+                    quote: "In your arms, I have found my home, my peace, and my forever."
+                },
+                {
+                    message: "My dearest Eddi, you are the light that brightens my darkest days. With you, every moment feels like pure magic and endless love.",
+                    quote: "I choose you, Eddi. And I'll choose you over and over. Without pause, without doubt, in a heartbeat."
+                },
+                {
+                    message: "Eddi, my love for you grows stronger with each passing day. You are my today and all of my tomorrows, my everything.",
+                    quote: "You are my sun, my moon, and all my stars, Eddi. You are everything I ever dreamed of."
+                },
+                {
+                    message: "In your eyes, Eddi, I see my future. In your smile, I find my happiness. In your love, I am complete and whole.",
+                    quote: "I love you not only for what you are, but for what I am when I am with you, my dear Eddi."
+                },
+                {
+                    message: "Eddi, you make my heart skip a beat and my soul dance with joy. Being with you feels like coming home to paradise.",
+                    quote: "I fell in love with you, Eddi, because of the million things you never knew you were doing."
+                },
+                {
+                    message: "You are my best friend, my soulmate, my everything, Eddi. I am so grateful for every moment we share together.",
+                    quote: "Whatever our souls are made of, yours and mine are the same, my beautiful Eddi."
+                },
+                {
+                    message: "When I'm with you, Eddi, I feel like I can conquer the world. Your love gives me strength, courage, and endless happiness.",
+                    quote: "You are the finest, loveliest, tenderest, and most beautiful person I have ever known, Eddi."
+                },
+                {
+                    message: "Eddi, you've touched my heart in ways I never knew existed. My love for you is infinite, eternal, and unconditional.",
+                    quote: "I would rather spend one lifetime with you, Eddi, than face all the ages of this world alone."
+                },
+                {
+                    message: "Every love story is beautiful, but ours is my favorite, Eddi. You make every day an adventure filled with love and laughter.",
+                    quote: "You are my heart, my life, my one and only thought, my precious Eddi."
+                },
+                {
+                    message: "With you, Eddi, I've learned what true love means. You are my greatest blessing and my deepest joy, forever and always.",
+                    quote: "I love you more than yesterday, less than tomorrow, and forever with all my heart, my sweet Eddi."
+                }
+            ];
+
+            // DOM elements
+            const loveMessage = document.getElementById('loveMessage');
+            const quoteText = document.getElementById('quoteText');
+            const nextMessageBtn = document.getElementById('nextMessageBtn');
+            const increaseLoveBtn = document.getElementById('increaseLoveBtn');
+            const loveMeterFill = document.getElementById('loveMeterFill');
+            const imageModal = document.getElementById('imageModal');
+            const modalImage = document.getElementById('modalImage');
+            const modalClose = document.getElementById('modalClose');
+            const card = document.querySelector('.card');
+
+            let currentLove = 90;
+            let currentMessageIndex = 0;
+
+            // Open image in modal
+            window.openModal = function (src) {
+                modalImage.src = src;
+                imageModal.classList.add('active');
+            };
+
+            // Create sparkle effect
+            function createSparkle(x, y) {
+                const sparkles = ['✨', '💫', '⭐', '🌟', '💖', '💕', '💗'];
+                for (let i = 0; i < 6; i++) {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+                    sparkle.style.left = x + 'px';
+                    sparkle.style.top = y + 'px';
+
+                    const tx = (Math.random() - 0.5) * 120;
+                    const ty = (Math.random() - 0.5) * 120;
+                    sparkle.style.setProperty('--tx', tx + 'px');
+                    sparkle.style.setProperty('--ty', ty + 'px');
+
+                    document.body.appendChild(sparkle);
+                    setTimeout(() => sparkle.remove(), 1000);
+                }
+            }
+
+            // Update message
+            function updateMessage() {
+                const msg = loveMessages[currentMessageIndex];
+
+                loveMessage.style.opacity = '0';
+                quoteText.style.opacity = '0';
+
+                setTimeout(() => {
+                    loveMessage.textContent = msg.message;
+                    quoteText.textContent = '"' + msg.quote + '"';
+
+                    loveMessage.style.transition = 'opacity 0.6s ease';
+                    quoteText.style.transition = 'opacity 0.6s ease';
+                    loveMessage.style.opacity = '1';
+                    quoteText.style.opacity = '1';
+                }, 300);
+
+                currentMessageIndex = (currentMessageIndex + 1) % loveMessages.length;
+            }
+
+            // Update love meter
+            function updateLoveMeter() {
+                currentLove = Math.min(currentLove + 5, 100);
+                loveMeterFill.style.width = currentLove + '%';
+                loveMeterFill.innerHTML = `<span>❤️ ${currentLove}%</span>`;
+
+                if (currentLove === 100) {
+                    loveMeterFill.innerHTML = '<span>❤️ ∞ Infinite Love For Eddi!</span>';
+                    setTimeout(() => {
+                        createSparkle(window.innerWidth / 2, window.innerHeight / 2);
+                    }, 300);
+                }
+            }
+
+            // Close modal
+            modalClose.addEventListener('click', function () {
+                imageModal.classList.remove('active');
+            });
+
+            imageModal.addEventListener('click', function (e) {
+                if (e.target === imageModal) {
+                    imageModal.classList.remove('active');
+                }
+            });
+
+            // Event listeners
+            nextMessageBtn.addEventListener('click', function (e) {
+                createSparkle(e.clientX, e.clientY);
+                updateMessage();
+            });
+
+            increaseLoveBtn.addEventListener('click', function (e) {
+                createSparkle(e.clientX, e.clientY);
+                updateLoveMeter();
+            });
+
+            // Click on reason cards
+            document.querySelectorAll('.reason-card').forEach(card => {
+                card.addEventListener('click', function (e) {
+                    const rect = this.getBoundingClientRect();
+                    createSparkle(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                    this.style.animation = 'none';
+                    setTimeout(() => this.style.animation = null, 10);
+                });
+            });
+
+            // Double click for special message
+            card.addEventListener('dblclick', function (e) {
+                createSparkle(e.clientX, e.clientY);
+                loveMessage.textContent = "Eddi, you are the love of my life, and I cherish every single moment with you. You make me the happiest person alive! ❤️";
+                quoteText.textContent = '"My love for you, Eddi, is more than words can express, more than actions can show. You are my forever."';
+            });
+
+            // Automatic love meter increase (subtle)
+            setInterval(() => {
+                if (currentLove < 100) {
+                    currentLove = Math.min(currentLove + 1, 100);
+                    loveMeterFill.style.width = currentLove + '%';
+                    loveMeterFill.innerHTML = `<span>❤️ ${currentLove}%</span>`;
+
+                    if (currentLove === 100) {
+                        loveMeterFill.innerHTML = '<span>❤️ ∞ Infinite Love For Eddi!</span>';
+                    }
+                }
+            }, 5000);
+
+            // Random sparkles
+            setInterval(() => {
+                const x = Math.random() * window.innerWidth;
+                const y = Math.random() * window.innerHeight;
+                if (Math.random() > 0.7) {
+                    createSparkle(x, y);
+                }
+            }, 3000);
+
+        })();
+    </script>
+</body>
+
+</html>
